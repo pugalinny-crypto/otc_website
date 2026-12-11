@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details | OTC Training Centre</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/programs.css">
+</head>
+
+<body>
+
+  <!-- ==================== NAV ==================== -->
+  <nav class="nav" id="nav"
+       style="position: sticky; top: 0; background: var(--bg-card); z-index: 100; box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
+
+    <div class="nav-wrap">
+
+      <a href="index.html" class="brand">
+        <img src="images/otc_logo.png" alt="OTC Logo" height="40">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nl">Home</a></li>
+        <li><a href="public-programs.html" class="nl">Public Programs</a></li>
+        <li><a href="customized-program.html" class="nl">Customized (In-House)</a></li>
+        <li><a href="career.html" class="nl">Careers</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="https://api.whatsapp.com/send?phone=60125882263"
+           class="nav-wa"
+           target="_blank">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+        </a>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- ==================== MAIN ==================== -->
+<main>
+
+  <!-- COURSE HERO -->
+  <section class="details-hero">
+
+    <div class="wrap">
+
+      <span class="cc-tag ai" id="course-cat-tag">
+        Training Program
+      </span>
+
+      <h1 class="sec-title" id="course-title">
+        Course Title
+      </h1>
+
+<div class="cc-meta"
+     style="flex-direction: row; gap: 20px; border-top: none; margin-bottom: 0;">
+
+  <span>
+    <i class="fa fa-calendar"></i>
+    <span id="course-date"></span>
+  </span>
+
+  <span>
+    <i class="fa fa-clock"></i>
+    <span id="course-time"></span>
+  </span>
+
+  <span>
+    <i class="fa fa-map-marker"></i>
+    <span id="course-venue"></span>
+  </span>
+
+  <span>
+    <i class="fa fa-clock"></i>
+    <span id="course-duration"></span>
+  </span>
+
+  <span>
+    <i class="fa fa-certificate"></i>
+    <span id="course-hrd"></span>
+  </span>
+
+</div>
+
+    </div>
+
+  </section>
+
+
+    <!-- COURSE CONTENT -->
+    <div class="wrap details-wrapper">
+
+      <!-- ==================== LEFT CONTENT ==================== -->
+      <div class="details-content">
+
+        <!-- PROGRAM OVERVIEW -->
+        <div class="content-block">
+
+          <h2>Program Overview</h2>
+
+          <p id="course-desc">
+            Course description will appear here.
+          </p>
+
+        </div>
+
+
+        <!-- KEY OBJECTIVES -->
+        <div class="content-block">
+
+          <h2>Key Objectives</h2>
+<p id="objectives-intro"></p>
+
+<ul id="course-objectives">
+  <!-- Objectives will be inserted using JavaScript -->
+</ul>
+
+<p id="software-note"></p>
+</div>
+
+<div class="content-block" id="training-approach-block">
+
+  <h2>Training Approach</h2>
+
+  <p id="training-intro"></p>
+
+  <div id="training-approach"></div>
+
+</div>
+
+
+<div class="content-block" id="who-should-attend-block">
+
+  <h2>Who Should Attend</h2>
+
+  <p id="who-should-attend"></p>
+
+</div>
+
+        <!-- COURSE CONTENT -->
+        <div class="content-block">
+
+          <h2>Course Content</h2>
+
+          <div id="course-content">
+            <!-- Course content will appear here -->
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ==================== RIGHT SIDEBAR ==================== -->
+      <div class="details-sidebar">
+
+
+        <!-- RESOURCES -->
+        <div class="sidebar-box">
+
+          <h3>Resources</h3>
+
+          <a href="#"
+             target="_blank"
+             class="btn-download"
+             id="brochure-link">
+
+            <i class="fa-solid fa-file-pdf"></i>
+            Download Brochure
+
+          </a>
+
+        </div>
+
+
+        <!-- HOW TO SUBMIT -->
+        <div class="sidebar-box how-to-submit">
+
+          <h3>How to Submit Enquiry</h3>
+
+          <ol>
+
+            <li>
+              Fill in the program enquiry form below with your details.
+            </li>
+
+            <li>
+              Our training consultant will contact you within 24 hours.
+            </li>
+
+            <li>
+              We will provide a detailed proposal, quotation, and schedule.
+            </li>
+
+            <li>
+              Once confirmed, we will assist you with the HRD Corp grant application (if applicable).
+            </li>
+
+          </ol>
+
+        </div>
+
+
+        <!-- ENQUIRY FORM -->
+        <div class="sidebar-box">
+
+          <h3>Program Enquiry Form</h3>
+
+          <form class="enquiry-form"
+                onsubmit="submitEnquiry(event)">
+
+            <input
+              type="text"
+              placeholder="Full Name"
+              required
+            >
+
+            <input
+              type="email"
+              placeholder="Email Address"
+              required
+            >
+
+            <input
+              type="tel"
+              placeholder="Contact Number"
+              required
+            >
+
+            <input
+              type="text"
+              placeholder="Company Name"
+              required
+            >
+
+            <select required>
+
+              <option value="" disabled selected>
+                Number of Pax
+              </option>
+
+              <option value="1-5">
+                1 - 5 pax
+              </option>
+
+              <option value="6-10">
+                6 - 10 pax
+              </option>
+
+              <option value="11-20">
+                11 - 20 pax
+              </option>
+
+              <option value="20+">
+                More than 20 pax
+              </option>
+
+            </select>
+
+            <textarea
+              placeholder="Additional Remarks / Specific Needs"
+              rows="4">
+            </textarea>
+
+            <button type="submit">
+              Submit Enquiry
+              <i class="fa fa-paper-plane"></i>
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+
+    /*
+    ============================================================
+    GET COURSE ID FROM URL
+    ============================================================
+
+    Example:
+
+    course-details.html?id=public-excel
+
+    The value "public-excel" will be stored in courseId.
+    */
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const courseId = urlParams.get('id');
+
+
+    /*
+    ============================================================
+    COURSE DATA
+    ============================================================
+
+    Add/edit the information for each course here.
+
+    You can later replace the sample text with the actual
+    content for each course.
+    */
+
+    const courseData = {
+
+
+      /* ========================================================
+         PUBLIC PROGRAMS
+      ======================================================== */
+
+
+      'public-excel': {
+
+        title: 'Microsoft Excel – Basic To Intermediate Level',
+
+  catName: 'Hybrid Training',
+  catClass: 'ai',
+
+  date: '12 & 13 Oct 2026 (Mon & Tue)',
+  time: '9:00 AM – 5:00 PM',
+  venue: 'Subang, Selangor / Remote Online Training',
+
+  duration: '2 Days',
+  hrd: 'HRD Corp Claimable',
+
+        description: `
+        Microsoft Excel – Basic to Intermediate Level: Learn essential Excel skills for data entry, calculations, reporting, and efficient business operations. Employees across all departments are expected to organize information efficiently, produce accurate reports, and manage data professionally.
+        This practical 2-day course is designed for beginners and junior users who want to build strong foundational and intermediate Excel skills for daily office work. Participants will learn through hands-on exercises, realistic workplace examples, and guided activities that focus on productivity and reporting efficiency.
+        This program also serves as the foundation pathway for participants who wish to continue into the “Microsoft Excel – Intermediate to Advanced Level” course.
+        `,
+
+        objectivesIntro: 'On completion of the programme, participants will be able to:',
+
+        objectives: [
+
+        '- Navigate and use Excel confidently',
+
+        '- Create and manage professional worksheets',
+
+        '- Apply formulas and functions accurately',
+
+        '- Organize and manage business data efficiently',
+
+        '- Use sorting, filtering, and validation tools',
+
+        '- Create charts and simple reports',
+
+        '- Analyze data using basic PivotTables',
+
+        '- Improve daily productivity using Excel tools',
+
+        '- Prepare structured data for advanced reporting',
+
+        ],
+
+        software: 'Suggested Software: Microsoft Excel 2019 / 2021 / Microsoft 365',
+
+        content: [
+          '<strong>DAY 1 – Excel Fundamentals & Data Handling</strong>',
+          '<strong>Module 1: Introduction to Microsoft Excel</strong>',
+          '• Understanding the Excel interface',
+          '• Navigating worksheets and workbooks',
+          '• Creating, saving, and managing files',
+          '• Understanding rows, columns, cells, and ranges',
+          '• Excel best practices for office work',
+
+          '<strong>Module 2: Data Entry & Worksheet Formatting</strong>',
+          '• Efficient data entry techniques',
+          '• AutoFill and Flash Fill',
+          '• Formatting text, numbers, and dates',
+          '• Applying borders, colors, and styles',
+          '• Using Format Painter',
+          '• Creating professional worksheets',
+
+          '<strong>Module 3: Essential Formulas & Functions</strong>',
+          '• Formula basics and calculations',
+          '• Relative and Absolute Cell References',
+          '• Mathematical Functions:',
+          '&nbsp;&nbsp;&nbsp;&nbsp;- SUM, AVERAGE, MIN, MAX, COUNT',
+          '• Logical Function:',
+          '&nbsp;&nbsp;&nbsp;&nbsp;- IF',
+          '• Text Functions:',
+          '&nbsp;&nbsp;&nbsp;&nbsp;- LEFT, RIGHT, CONCAT, TRIM',
+          '• Date Functions:',
+          '&nbsp;&nbsp;&nbsp;&nbsp;- TODAY, NOW',
+
+          '<strong>Module 4: Organizing and Managing Data</strong>',
+          '• Sorting and filtering data',
+          '• Creating and managing Tables',
+          '• Removing duplicates',
+          '• Data validation',
+          '• Creating drop-down lists',
+          '• Freeze Panes and worksheet viewing tools',
+
+          '<strong>Module 5: Charts & Visual Reporting</strong>',
+          '• Creating:',
+          '&nbsp;&nbsp;&nbsp;&nbsp;- Column charts, Bar charts, Pie charts, Line charts',
+          '• Formatting charts professionally',
+          '• Introduction to visual reporting',
+
+          '<strong>DAY 2 – Intermediate Reporting & Data Analysis</strong>',
+          '<strong>Module 6: Intermediate Functions</strong>',
+          '• COUNTIF / SUMIF',
+          '• COUNTIFS / SUMIFS',
+          '• IFERROR',
+          '• Basic VLOOKUP',
+          '• Combining formulas efficiently',
+          '• Formula troubleshooting basics',
+
+          '<strong>Module 7: PivotTables & PivotCharts</strong>',
+          '• Understanding PivotTables',
+          '• Creating PivotTables from raw data',
+          '• Sorting and filtering PivotTables',
+          '• Basic grouping and summarizing',
+          '• Creating PivotCharts',
+          '• Introduction to slicers',
+
+          '<strong>Module 8: Workbook Productivity Techniques</strong>',
+          '• Worksheet protection',
+          '• Essential keyboard shortcuts',
+          '• Quick Analysis tools',
+        ],
+
+        brochure: 'https://otc.com.my/wp-content/uploads/2026/07/Brochure-MICROSOFT-EXCEL-BASIC-TO-INTERMEDIATE-LEVEL-Oct-26-OTCSB.pdf'
+
+      },
+
+
+      'public-claude': {
+
+        title: 'Leveraging Claude AI For Accounting & Finance Professionals',
+
+  catName: 'Hybrid Training',
+  catClass: 'ai',
+
+  date: '12 & 13 Oct 2026 (Mon & Tue)',
+  time: '9:00 AM – 5:00 PM',
+  venue: 'Subang, Selangor / Remote Online Training',
+
+  duration: '2 Days',
+  hrd: 'HRD Corp Claimable',
+
+        description: `
+        <p>Claude 4.6 AI tool series have seen a massive surge in AI generative tool popularity by positioning itself as the “Pro-Grade” choice for deep work, complex engineering, and long-form writing. Also, it has a massive 1 million tokens window which can remember and perform reasoning of about 750,000 words and 30,000 codes. This Claude AI for Accounting and Finance training is designed to help finance professionals understand how artificial intelligence can be applied to improve accounting processes, financial analysis, reporting efficiency, and daily productivity. Participants will learn practical ways to integrate Claude AI into finance workflows while maintaining professional judgement and data security.
+        <p>This two-day course is designed to equip accounting and finance professionals with the knowledge and practical skills needed to leverage the latest Claude Generative Artificial Intelligence (AI) tools technology. The course will introduce participants to enhanced Claude AI which has an adaptive reasoning feature to support productivity improvement like dashboard data preparation, instructions for agentic task automations, deeper and complex calculations, and data analysis for better insights in accounting and financial data.
+        <p>Participants will explore the fundamentals of generative AI, and understand its application in accounting operations, financial reporting, and analysis. Participants are expected to engage in hands-on exercises to integrate AI like customising daily workflows for automation, creating AI agents, and leveraging AI for insights and learning the latest technical accounting and finance standards. Through this Claude AI for Accounting and Finance programme, participants will gain practical exposure to AI-powered tools that support financial decision-making, automation, research activities, and effective communication of financial information.
+        <p>The course combines theoretical understanding of AI use cases and hands-on practical exercises using sample data sets. Besides, the ethical considerations of the use of any generative AI tool will be highly emphasised for data privacy and protection.
+        <p><strong>Tools Needed:</strong> Laptop, Devices.
+        <p><strong>Tools Covered:</strong> Claude Free & Claude Subscription Pro (claude.ai) and hybrid generative AI tools with Claude features (example: POE.com, Use AI).
+        `,
+        objectivesIntro: 'On completion of the programme, participants will be able to:',
+
+        objectives: [
+
+        '- Understand the fundamentals of Claude Generative AI and its AI hybrid application tools in accounting and finance',
+
+        '- Learn how to use AI to automate routine accounting tasks like bookkeeping, budgeting, and supporting financial analysis and financial reporting',
+
+        '- Confidently use Claude Free and Pro for core accounting and finance tasks, with a clear awareness of data privacy obligations',
+        '- Enhance decision-making using AI-driven models and simulations',
+
+        '- Articulate where AI tools genuinely augment professional judgement and where human expertise must prevail, in alignment with MIA, ACCA, and CPA professional standards',
+
+        '- Understand and apply enhanced ethical and privacy issues involved in AI deployment within financial environments',
+
+        ],
+trainingIntro: 'Where appropriate, activities will include the following:',
+
+trainingApproach: `
+  <ul>
+    <li>- Hybrid Class Interactive Lectures</li>
+    <li>- Gamified Spot Quizzes for Pre and Post Test</li>
+    <li>- Hands-on practical exercises using real-world datasets and crafting customized AI prompts</li>
+  </ul>
+`,
+whoShouldAttend: `
+Junior, Senior executives, and managerial level Finance & Accounting Professionals who want to upskill and leverage Claude Generative Artificial Intelligence (AI) version tools for productivity improvement.
+`,
+
+        content: [
+
+          '<strong>Module 1: Meet Claude, Your AI Finance Co-Pilot</strong>',
+          '• Understand key terms in AI like Deep learning, Machine learning, Natural Language Processing (NLP), and neural networks and how they reflect in Gen AI tools for accounting and finance tasks.',
+          '• Dos and Don’ts in crafting prompts for generating output for AI Tools.',
+          '• Claude Free vs Pro: feature comparison relevant to finance work.',
+          '• Setting up Claude safely in a corporate or SME environment.',
+          '• Understanding knowledge cutoff dates and their impact on financial guidance.',
+          '• First practical prompts: explaining accounting and taxation latest standards and updates.',
+
+          '<strong>Module 2: Prompt Engineering Techniques</strong>',
+          '• The anatomy of a great finance prompt: Role, Task, Context, and Format.',
+          '• Prompt chaining for multi-step accounting workflows.',
+          '• Negative prompting: excluding irrelevant or harmful outputs.',
+          '• Configuring Claude Projects for recurring finance tasks.',
+          '• Building reusable prompt templates for management accounts commentary.',
+          '• Iterating and refining outputs — giving productive feedback to Claude.',
+
+          '<strong>Module 3: Financial Reporting & Analysis Accelerator</strong>',
+          '• Drafting Management Discussion and Analysis narratives with Claude.',
+          '• Variance analysis commentary: actual vs budget vs prior year.',
+          '• Summarising financials for non-finance stakeholders and SME owners.',
+          '• MFRS and MPERS disclosure note drafting and gap review.',
+          '• KPI dashboard interpretation and anomaly identification.',
+          '• Audit support: working paper narratives and review checklists.',
+
+          '<strong>Module 4: Leveraging Claude as Accounting and Taxation Technical Research Agent and Companion</strong>',
+          '• Malaysian tax research with Claude: ITA, Public Rulings, LHDN guidelines.',
+          '• Sales and Services Tax: scope, exemptions, and registration obligations.',
+          '• Creating AI Agents or customized prompts for agentic mode tasks for subject matter expertise.',
+          '• Corporate tax provision workings: narrative and disclosure support.',
+          '• Transfer pricing documentation: structuring TP reports with Claude.',
+          '• Critical verification workflow: when and how to cross-check Claude on tax matters.',
+
+          '<strong>Module 5: Budgeting, Forecasting and Financial Planning and Analysis</strong>',
+          '• Scenario planning narratives: base, bull, and bear case storylines.',
+          '• Drafting budget assumptions documents and board budget memos.',
+          '• Zero-based budgeting: challenging cost centre assumptions with Claude.',
+          '• Rolling forecast commentary — automating the analytical narrative.',
+          '• Cash flow forecasting: risk factors and sensitivity analysis narratives.',
+          '• KPI target-setting frameworks with Claude as a strategic sounding board.',
+
+          '<strong>Module 6: Data Storytelling & Finance Communication</strong>',
+          '• Structuring finance presentations for different stakeholder audiences.',
+          '• Building data dashboards and narratives.',
+          '• Writing executive summaries: one-page financial briefs with Claude.',
+          '• Email drafting: collections, credit limit requests, audit query responses.',
+          '• Slide deck content: presenter notes and CFO talking points.',
+
+          '<strong>Module 7: Governance and AI Ethics for Future-Ready Accountants and Finance Professionals</strong>',
+          '• AI hallucination risks in financial and tax contexts — real case studies.',
+          '• PDPA 2010 compliance: data classification for AI use in finance.',
+          '• Building an organisational AI Usage Policy for finance teams.',
+          '• Human-in-the-loop controls and review workflows for AI-generated content.',
+          '• Professional liability: Chartered Accounting Bodies Professional guidelines on AI assistance.',
+          '• The future finance professional: skills to develop alongside AI tools.',
+
+        ],
+
+        brochure: 'https://otc.com.my/wp-content/uploads/2026/07/Brochure-LEVERAGING-CLAUDE-AI-FOR-ACCOUNTING-FINANCE-PROFESSIONALS-Oct-2026-OTCSB.pdf'
+
+      },
+
+
+      'public-copilot': {
+
+        title: 'Mastering Microsoft Word, Excel & Powerpoint With Copilot, ChatGPT & Gemini',
+
+        catName: 'Hybrid Training',
+
+        catClass: 'it',
+
+        date: '14 & 15 Oct 2026 (Wed & Thu)',
+        time: '9:00 AM – 5:00 PM',
+        venue: 'Subang, Selangor / Remote Online Training',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description: `
+        <p>Microsoft Office AI : In today’s fast-paced workplace, professionals are expected to create high-quality documents, analyze data, prepare insightful reports, develop engaging presentations, and communicate information effectively—all while working within tight deadlines. Generative AI tools such as Microsoft Copilot, ChatGPT, and Google Gemini can transform the way these tasks are performed by helping users generate and refine content, analyze information, develop formulas, summarize data, improve presentations, and streamline repetitive work.</p>
+        <p>AI-Powered Workplace Productivity: Mastering Microsoft Office AI : Word, Excel & PowerPoint with Copilot, ChatGPT & Gemini is a practical, hands-on course designed to help participants harness the power of AI alongside Microsoft Word, Excel, and PowerPoint. Participants will learn how to use Microsoft Office AI to create professional documents, improve business writing, generate and troubleshoot Excel formulas, analyze and interpret data, develop reports, and design more effective presentations.</p>
+        <p>Through real-world business scenarios, guided demonstrations, hands-on exercises, and practical Microsoft Office AI prompting techniques, participants will learn how to communicate effectively with AI, evaluate AI-generated outputs, refine results, and apply AI responsibly in their daily work. The Microsoft Office AI course emphasizes practical productivity rather than theory, enabling participants to identify opportunities where AI can save time, improve accuracy, enhance creativity, and increase the overall quality of their work.</p>
+        <p>The techniques Microsoft Office AI introduced are designed to be practical and platform-flexible, allowing participants to apply the concepts using Copilot, ChatGPT, Gemini, or other approved generative AI platforms, subject to the features, licensing, data-security requirements, and AI policies of their organization.</p>
+        `,
+
+        objectivesIntro: 'On completion of the programme, participants will be able to:',
+
+        objectives: [
+
+        '- Understand how generative AI tools can enhance productivity and efficiency when working with Microsoft Office AI : Word, Excel, and PowerPoint.',
+        '- Develop effective AI prompts to generate accurate, relevant, and high-quality business outputs.',
+        '- Apply prompt engineering techniques across Copilot, ChatGPT, Gemini, and other approved AI platforms without relying on a single AI tool or interface.',
+        '- Use AI in Microsoft Word to draft, rewrite, summarize, edit, refine, and improve professional business documents.',
+        '- Use AI in Microsoft Excel to generate, explain, troubleshoot, and improve formulas and functions for common workplace tasks.',
+        '- Leverage AI for data analysis to interpret data, identify trends and insights, summarize findings, and support business reporting.',
+        '- Use AI in PowerPoint to develop presentation structures, slide content, key messages, visual ideas, and speaker notes.',
+        '- Apply AI-assisted techniques to streamline repetitive tasks, improve work quality, and save time in everyday office activities.',
+        '- Evaluate, verify, and refine AI-generated content to ensure accuracy, relevance, consistency, professionalism, and suitability for business use.',
+        '- Integrate AI into daily workplace workflows responsibly while maintaining human judgment, data confidentiality, quality control, and organizational AI policies.',
+
+        ],
+
+        content: [
+          '<strong>DAY 1</strong>',
+          '<strong>Module 1.0: Getting Started with AI Tools for Microsoft Office</strong>',
+          '<strong>1.1 Understanding AI Tools in the Workplace</strong>',
+          '• What is Generative AI?',
+          '• Understanding AI Tools capabilities and limitations',
+          '• Common workplace use cases',
+          '• Best practices that apply across AI platforms',
+          '<em>Responsible use, privacy, confidentiality, and human verification</em>',
+
+          '<strong>1.2 Writing Effective Prompts</strong>',
+          '• Components of an effective, platform-neutral prompt',
+          '• Providing context and instructions',
+          '• Defining output formats',
+          '• Refining prompts and follow-up instructions for better results',
+
+          '<strong>1.3 Building Reusable Prompt Templates</strong>',
+          '• Document creation prompts',
+          '• Data analysis prompts',
+          '• Presentation development prompts',
+
+          '<strong>1.4 Hands-on Exercise</strong>',
+          '• Creating effective prompts for Word, Excel, and PowerPoint tasks',
+
+          '<strong>Module 2.0: Using AI Tools with Microsoft Word</strong>',
+          '<strong>2.1 Drafting Professional Documents</strong>',
+          '• Business letters',
+          '• Memos and announcements',
+          '• Reports and proposals',
+          '• Policies and procedures',
+
+          '<strong>2.2 Content Improvement and Editing</strong>',
+          '• Grammar and spelling correction',
+          '• Rewriting for clarity and professionalism',
+          '• Adjusting writing tone',
+          '• Simplifying complex content',
+
+          '<strong>2.3 Summarizing and Organizing Information</strong>',
+          '• Executive summaries',
+          '• Meeting notes and minutes',
+          '• Research summaries',
+          '• Action-item extraction',
+
+          '<strong>2.4 Creating Workplace Documentation</strong>',
+          '• SOPs and work instructions',
+          '• Training materials',
+          '• User guides',
+          '• Job descriptions',
+
+          '<strong>2.5 Advanced Word Productivity</strong>',
+          '• Creating document outlines',
+          '• Generating report structures',
+          '• Creating templates and reusable content',
+          '• Developing document review checklists',
+
+          '<strong>2.6 Hands-on Exercise</strong>',
+          '• Generate a business report from raw information',
+          '• Create meeting minutes from discussion notes',
+          '• Develop an SOP using AI Tools',
+
+          '<strong>DAY 2</strong>',
+          '<strong>Module 3.0: Using AI Tools with Microsoft Excel</strong>',
+          '<strong>3.1 AI Tools as an Excel Assistant</strong>',
+          '• Asking for Excel formulas',
+          '• Understanding formula logic',
+          '• Formula troubleshooting techniques',
+          '• Converting business requirements into formulas',
+
+          '<strong>3.2 Formula Development and Automation</strong>',
+          '• IF and IFS functions',
+          '• XLOOKUP and VLOOKUP',
+          '• INDEX and MATCH',
+          '• COUNTIF and SUMIF',
+          '• Text functions',
+          '• Date and time functions',
+
+          '<strong>3.3 Data Analysis with AI Tools</strong>',
+          '• Identifying trends and patterns',
+          '• Summarizing large datasets',
+          '• Explaining data insights',
+          '• Creating analytical reports',
+
+          '<strong>3.4 Data Cleaning and Preparation</strong>',
+          '• Identifying data quality issues',
+          '• Standardizing data',
+          '• Handling duplicates',
+          '• Preparing data for analysis',
+
+          '<strong>3.5 Reporting Support</strong>',
+          '• Report structure recommendations',
+          '• Data interpretation assistance',
+          '• Visualization recommendations',
+          '• Executive summary generation',
+
+          '<strong>3.6 Hands-on Exercise</strong>',
+          '• Generate formulas from business scenarios',
+          '• Analyze sales and operational data',
+          '• Produce analytical reports using AI Tools guidance',
+
+          '<strong>Module 4.0: Using AI Tools with Microsoft PowerPoint</strong>',
+          '<strong>4.1 AI-Assisted Presentation Planning</strong>',
+          '• Creating presentation outlines',
+          '• Structuring presentations logically',
+          '• Defining key messages',
+          '• Audience-focused content development',
+
+          '<strong>4.2 Generating Slide Content</strong>',
+          '• Slide titles and headings',
+          '• Executive summaries',
+          '• Key talking points',
+          '• Presentation narratives',
+
+          '<strong>4.3 Data Storytelling with AI Tools</strong>',
+          '• Converting reports into presentations',
+          '• Creating management presentations',
+          '• Presenting analytical findings',
+          '• Building compelling stories from data',
+
+          '<strong>4.4 Enhancing Presentation Quality</strong>',
+          '• Improving slide readability',
+          '• Simplifying complex information',
+          '• Creating impactful conclusions',
+          '• Developing call-to-action slides',
+
+          '<strong>4.5 Speaker Notes and Presentation Delivery</strong>',
+          '• Generating speaker notes',
+          '• Anticipating audience questions',
+          '• Presentation rehearsal support',
+          '• Executive briefing preparation',
+
+          '<strong>4.6 Visual Design Recommendations</strong>',
+          '• Chart recommendations',
+          '• Infographic concepts',
+          '• Diagram suggestions',
+          '• Presentation layout ideas',
+
+          '<strong>4.7 Hands-on Exercise</strong>',
+          '• Convert a business report into a PowerPoint presentation',
+          '• Generate speaker notes and presentation storyline',
+          '•  Create a management briefing deck using AI Tools',
+
+          '<strong>Module 5.0: Integrated Productivity Project</strong>',
+          '<strong>5.1 End-to-End Business Scenario</strong>',
+          'Participants will complete a workplace project by:',
+          'Microsoft Word',
+          '• Drafting a professional business report',
+          '• Creating an executive summary',
+          'Microsoft Excel',
+          '• Cleaning and analyzing business data',
+          '• Generating formulas and data summaries',
+          '•  Producing analytical findings',
+          'Microsoft PowerPoint',
+          '• Creating an executive presentation based on findings',
+          '•  Developing speaker notes and presentation content',
+          
+          '<strong>5.2 Final Deliverables</strong>',
+          '• AI-assisted business report created with an approved AI platform',
+          '• Excel analysis workbook',
+          '• Executive presentation deck',
+          '• Management summary document',
+
+          '<strong>5.3 Project Presentation and Review</strong>',
+          '• Review AI-generated outputs',
+          '• Validate accuracy and quality',
+          '• Apply best practices for workplace implementation',
+
+
+
+        ],
+
+        brochure: 'https://otc.com.my/wp-content/uploads/2026/09/Brcohure-Mastering-Microsoft-Word-Excel-PowerPoint-with-Copilot-ChatGPT-Gemini-Oct-26-OTCSB.pdf'
+
+      },
+
+
+      'public-discipline': {
+
+        title: 'Managing Discipline And Misconduct-Handling Absenteeism, Problematic Workers, And Poor Performance',
+
+        catName: 'Hybrid Training',
+
+        catClass: 'hr',
+        
+        date: '14 & 15 Oct 2026 (Wed & Thu)',
+        time: '9:00 AM – 5:00 PM',
+        venue: 'Subang, Selangor / Remote Online Training',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description: `
+        <p>Managing Discipline And Misconduct – Handling Absenteeism, Problematic Workers, And Poor Performance, a course which is designed to equip managers and HR professionals with the knowledge and practical skills to effectively manage workplace discipline and misconduct.</p>
+        <p>In today’s dynamic work environment, organisations often face challenges such as absenteeism, problematic employees, and declining performance. Handling these issues incorrectly can expose the company to legal risks, low morale, and operational disruptions. This program provides participants with a clear understanding of disciplinary procedures, legal compliance, and best practices in managing employee behaviour.</p>
+        <p>Participants will learn how to distinguish between minor and major misconduct, conduct proper investigations, implement fair disciplinary actions, and ensure compliance with employment laws. The training also emphasises practical application, enabling attendees to align disciplinary processes with company policies while safeguarding organisational interests.</p>
+        <p>Through interactive discussions, case studies, and group activities, participants will gain confidence in addressing disciplinary matters professionally, consistently, and lawfully.</p>
+        `,
+
+        objectivesIntro: 'On completion of the programme, participants will be able to:',
+
+        objectives: [
+
+        '- Understand the different between minor and major misconduct.',
+        '- Know how to act on misconduct happened in the workplace.',
+        '- Understanding the responsibility of employers and employees according to the laws.',
+        '- Know how to implement in practical approach the company’s discipline procedure.',
+        '- Know the consequences of the misconduct according to the law and the organization.',
+        '- Leverage AI for data analysis to interpret data, identify trends and insights, summarize findings, and support business reporting.',
+
+        ],
+       
+trainingApproach: 'This program is essentially participative.  There will be group interaction and lectures.',
+  
+
+        whoShouldAttend: `
+        General Manager, Manager, Head of Department / Division, Human Resources Manager or any personnel who has human resource functional responsibility and Supervisor.
+        `,
+
+        content: [
+          '<strong>1.  Introduction</strong>',
+          '1.1 Discipline And Misconduct',
+          '• The Needs Of Discipline In The Organization',
+          '• Employee – Employer / Trade Union Relations',
+          '• Solving Problems Together',
+          '• Understanding System, Policy, Rules And Discipline',
+
+          '1.2 Purpose',
+          '• Forming Positive Attitude',
+          '• Achieving High Performance',
+          '• Obeying The System, Policy, Rules And Laws',
+
+          '1.3  Discipline Prosedure',
+          '1.4  Disciplinary Actions Guideline',
+          '1.5  Natural Justice',
+
+          '1.6  Misconduct',
+          '• Definition',
+          '• Type Of Misconducts',
+          '• Industrial Court Cases For Misconducts',
+
+          '1.7   Forgiveness Or “Condonation”',
+          '1.8    The Meaning Of Domestic Inquiry',
+          '1.9     Principles Of Natural Justice',
+          '1.10 Domestic Inquiry Process',
+
+          '<strong>2. Functions And Responsibility Of Supervisor And Management Handling Discipline And Misconduct</strong>',
+          '2.1  Introduction',
+          '2.2  Complaints',
+
+          '2.3 Rights And Responsibilities',
+          '• Contract Of Service',
+          '• Rights Of An Employer',
+          '• Employer Responsibilities',
+          '• Rights Of Employee',
+          '• Employee Responsibilities',
+
+          '2.4  Conflict Of Priority Between Employers And Employees',
+          '2.5  The Way Of Handling Complaints',
+
+          '<strong>3. Funtions And Responsibilities</strong>',
+          '3.1 Supervisor As The Middleman',
+          '3.2  Rules Of Settling Complaints – Mutual Agreement',
+          '3.3  Ways Of Settling Personal Problem',
+          '3.4 Rules Of Disciplinary Actions',
+          '3.5  Relations And Negotiation',
+
+          '<strong>4. Handling Absenteeism And Problematic Workers</strong>',
+          '4.1 Leaves',
+          '• Leave Entitlement',
+          '• Granting Leave',
+          '• Prove Of Leave Approval',
+
+          '4.2 Absent Without Leave',
+          '4.3  Absenteeism And Lateness',
+          '4.4  Handling Absenteeism',
+          '• Step 1 – If The Problem Is Serious',
+          '• Step 2 – If The Problem Continues',
+          '• Reaction',
+          
+          '<strong>5. Handling Poor Performance</strong>',
+          '5.1 Preventing Poor Performance',
+          '5.2 Remedial Action To Assist Poor Performers',
+          '5.3 Performance Management Systems And Performance Appraisal',
+          '5.4 Disciplinary Action Against Poor Performers',
+
+          '<strong>6. Alternative Action</strong>',
+          'Step 1 : Receiving Complaint',
+          'Step 2 : Calls The Worker For Discussion',
+          'Step 3 : Explaination From Employee',
+          'Step 4 : Discussion',
+          '• What You Do If He Admit Of His Poor Performance?',
+          '• If He Denied Of The Accusation.',
+          '• Counseling Guideline',
+          'Step 5 : Further Actions',
+          'Step 6 : What Would You Do If There Is An Improvement Or No Improvement At All',
+
+          '<strong>7. Performance Improvement Plan (PIP)</strong>',
+          '7.1  The Purposes And When To Apply It',
+          '7.2  Steps To An Effective PIP',
+          '7.3 The End Of PIP',
+        ],
+
+        brochure: 'https://otc.com.my/wp-content/uploads/2026/09/Brochure-Managing-Discipline-And-Misconduct-Oct26-OTCSB.pdf'
+
+      },
+
+'public-ai-sales': {
+
+  title: 'AI For Sales, Marketing & Customer Experience',
+
+  catName: 'Hybrid Training',
+
+  catClass: 'ai',
+
+  date: '14 & 15 Oct 2026 (Wed & Thu)',
+
+  time: '9:00 AM – 5:00 PM',
+
+  venue: 'Bangsar, Kuala Lumpur / Remote Online Training',
+
+  duration: '2 Days',
+
+  hrd: 'HRD Corp Claimable',
+
+  description: `
+    <p>Artificial Intelligence (AI) is rapidly transforming the way organisations attract customers, drive sales, deliver marketing campaigns, and create exceptional customer experiences. This practical two-day AI Sales And Marketing programme equips participants with the knowledge and hands-on skills to leverage leading AI tools such as ChatGPT, Gemini, Microsoft Copilot, Claude, Canva AI, and other business-focused applications to enhance productivity, improve decision-making, and personalise customer engagement. Participants will learn how to use AI for lead generation, sales communication, content creation, marketing strategy, customer service, customer experience (CX), and customer insights while developing effective prompt engineering techniques to maximise AI performance. Through interactive demonstrations, real-world case studies, practical workshops, and group activities, participants will leave with a personalised AI implementation plan that enables them to confidently integrate AI into their sales, marketing, and customer experience functions while applying AI responsibly, ethically, and strategically.</p>
+  `,
+
+  objectives: [
+
+    '- Understand AI fundamentals and its business applications.',
+
+    '- Apply AI to improve lead generation and sales prospecting.',
+
+    '- Create personalised sales and marketing content with AI.',
+
+    '- Analyse customer behaviour and campaign performance using AI.',
+
+    '- Enhance customer experience through AI-driven insights and automation.',
+
+    '- Respond to customer enquiries and complaints more effectively using AI.',
+
+    '- Design high-quality prompts for consistent AI results.',
+
+    '- Increase workplace productivity through AI-powered workflows.',
+
+    '- Develop a practical AI implementation roadmap for their organisation.',
+
+    '- Use AI responsibly while maintaining human judgment and customer trust.'
+
+  ],
+
+  trainingApproach: 'Through interactive demonstrations, real-world case studies, practical workshops, and group activities.',
+
+  whoShouldAttend: `
+    This AI Sales and Marketing programme is suitable for:
+
+    • Sales Executives
+    • Marketing Professionals
+    • Customer Service Teams
+    • Business Development
+    • Managers
+    • Entrepreneurs
+  `,
+
+  content: [
+
+    '<strong>DAY 1 : AI FOR SALES AND MARKETING</strong>',
+
+    '<strong>Module 1: Introduction to AI in Business</strong>',
+    '• What is Artificial Intelligence?',
+    '• Types of AI used in business',
+    '• Generative AI vs Predictive AI',
+    '• Current AI trends in sales and marketing',
+    '• Benefits and limitations of AI',
+    '• Responsible and ethical AI use',
+    '• Overview of AI tools:',
+    '  - ChatGPT',
+    '  - Gemini',
+    '  - Claude',
+    '  - Microsoft Copilot',
+    '  - Perplexity',
+    '  - Canva AI',
+    '<strong>Activity</strong>',
+    '• AI Readiness Assessment',
+    '• AI Myths vs Facts Discussion',
+
+    '<strong>Module 2: AI for Sales Prospecting & Lead Generation</strong>',
+    '• Building Ideal Customer Profiles (ICP)',
+    '• Creating buyer personas using AI',
+    '• Finding prospects with AI',
+    '• Lead qualification using AI',
+    '• AI lead scoring concepts',
+    '• AI-assisted market research',
+    '• Competitor analysis using AI',
+    '<strong>Practical Workshop</strong>',
+    'Participants will use ChatGPT to:',
+    '• Create an ICP',
+    '• Generate buyer personas',
+    '• Research potential customers',
+
+    '<strong>Module 3: AI-Powered Sales Communication</strong>',
+    '• AI-generated cold emails',
+    '• LinkedIn outreach messages',
+    '• WhatsApp sales messages',
+    '• Follow-up emails',
+    '• Sales proposals',
+    '• Objection handling prompts',
+    '• Meeting preparation using AI',
+    '• Sales call scripts',
+    '<strong>Hands-on Activity</strong>',
+    'Generate:',
+    '• Cold email',
+    '• Follow-up email',
+    '• LinkedIn message',
+    '• WhatsApp message',
+    '• Sales meeting agenda',
+
+    '<strong>Module 4: AI for Marketing Content Creation</strong>',
+    '• Writing social media captions',
+    '• Facebook & Instagram campaigns',
+    '• Blog writing',
+    '• SEO optimisation',
+    '• Ad copy creation',
+    '• Video scripts',
+    '• Product descriptions',
+    '• Canva AI Magic Studio',
+    '<strong>Workshop</strong>',
+    'Create:',
+    '• Facebook campaign',
+    '• Instagram post',
+    '• LinkedIn article',
+    '• Product launch campaign',
+    '• Marketing calendar',
+
+    '<strong>Module 5: AI for Marketing Strategy & Analytics</strong>',
+    '• Customer segmentation',
+    '• AI-powered personalization',
+    '• Campaign optimisation',
+    '• Predictive marketing',
+    '• Customer behaviour analysis',
+    '• Marketing dashboards',
+    '• AI-generated reports',
+    '<strong>Case Study</strong>',
+    'Improving campaign performance using AI insights.',
+
+    '<strong>DAY 2 : AI FOR CUSTOMER EXPERIENCE & BUSINESS PRODUCTIVITY</strong>',
+
+    '<strong>Module 6: AI for Customer Experience (CX)</strong>',
+    '• What is Customer Experience (CX)?',
+    '• Customer journey mapping with AI',
+    '• AI-powered personalization',
+    '• Customer sentiment analysis',
+    '• Voice of Customer (VoC)',
+    '• Predicting customer needs',
+    '• AI recommendation engines',
+    '<strong>Workshop</strong>',
+    'Map the customer journey for your organisation and identify where AI can enhance each touchpoint.',
+
+    '<strong>Module 7: AI for Customer Service Excellence</strong>',
+    '• AI email assistants',
+    '• Complaint response generation',
+    '• Difficult customer scenarios',
+    '• Knowledge base creation',
+    '• FAQ automation',
+    '• AI call summaries',
+    '• Response consistency',
+    '<strong>Hands-on Exercise</strong>',
+    'Participants will create:',
+    '• Complaint responses',
+    '• Customer apology emails',
+    '• Live chat responses',
+    '• Escalation messages',
+    '• Service recovery scripts',
+
+    '<strong>Module 8: AI for Customer Insights & Relationship Management</strong>',
+    '• Customer feedback analysis',
+    '• Survey analysis',
+    '• Review analysis',
+    '• Sentiment detection',
+    '• Customer segmentation',
+    '• Loyalty prediction',
+    '• Churn prediction',
+    '• Next Best Action recommendations',
+    '<strong>Activity</strong>',
+    'Analyse customer reviews and identify:',
+    '• Positive themes',
+    '• Pain points',
+    '• Improvement opportunities',
+    '• Customer expectations',
+
+    '<strong>Module 9: Prompt Engineering for Sales, Marketing & Customer Experience</strong>',
+    '• Anatomy of a great prompt',
+    '• Role prompting',
+    '• Context prompting',
+    '• Persona prompting',
+    '• Chain-of-thought prompting (where appropriate)',
+    '• Iterative prompting',
+    '• Prompt libraries',
+    '• Prompt templates',
+    '<strong>Workshop</strong>',
+    'Build a reusable AI Prompt Library for:',
+    '• Sales',
+    '• Marketing',
+    '• Customer Service',
+    '• Leadership',
+    '• Daily productivity',
+
+    '<strong>Practical Activities Throughout the Programme</strong>',
+    '• AI Readiness Self-Assessment',
+    '• Build an Ideal Customer Profile (ICP)',
+    '• Create Buyer Personas with AI',
+    '• Generate Sales Emails & LinkedIn Messages',
+    '• Develop Marketing Campaigns',
+    '• Write SEO-Optimised Social Media Content',
+    '• Design Customer Journey Maps',
+    '• Draft Customer Service Responses',
+    '• Analyse Customer Feedback with AI',
+    '• Build a Personal AI Prompt Library'
+
+  ],
+
+  brochure: 'https://otc.com.my/wp-content/uploads/2026/08/Brochure-AI-for-Sales-Marketing-Customer-Experience-Oct-26-OTCSB.pdf'
+
+},
+
+
+'public-irbm': {
+  title: 'Navigating IRBM Stamp Duty Self-Assessment System',
+  catName: 'Hybrid Training',
+  catClass: 'hr',
+  date: '14 & 15 Oct 2026 (Wed & Thu)',
+  time: '9:00 AM – 5:00 PM',
+  venue: 'Subang, Selangor / Remote Online Training',
+  duration: '2 Days',
+  hrd: 'HRD Corp Claimable',
+
+  description: `
+    <p>In Malaysia IRBM’s stamp duties are imposed on instruments and not transactions. An instrument is defined as any written document. In general, stamp duty is levied on legal, commercial and financial instruments. The person liable to pay stamp duty is set out in the Third <a href="https://www.linkedin.com/company/otctrainingcentresb/?viewAsMember=true" target="_blank">Schedule of Stamp Act 1949.</a></p>
+
+    <p>Under Sistem Taksir Sendiri Duti Setem (SDSAS), taxpayers or appointed agents must submit a stamp duty return together with the executed instruments/agreements and required information electronically, self-assess the applicable stamp duty and make payments within a specified timeframe.</p>
+
+    <p>Moving forward, the IRBM Stamp Duty self-assessment will come into effect in phases, commencing 1 January 2026. The phased implementation are as follows:</p>
+
+    <p><strong>Phased implementation:</strong></p>
+    <p>Phase 1 (2026) : Rentals, leases, general stamping and securities</p>
+    <p>Phase 2 (2027) : Property ownership transfers</p>
+    <p>Phase 3 (2028) : Other instruments and agreement</p>
+
+    <p>With the phased implementation, taxpayers will be required to independently calculate and pay stamp duty based on the type of instruments or agreements. Failure to comply or make a correct return will be liable to fines and penalties, following the amended Stamp Act.</p>
+  `,
+
+  objectives: [
+    'Develop a deeper understanding of requirements of self- assessment stamp duty latest based on amended Stamps Act 1949',
+    'Navigate and understand how to register company or individual profile under STAMPS website based on user manual, apply for relevant stamp duties and also payment.',
+    'Learn the consequences of non-compliance penalties which is late declaration and payment of stamp duties.',
+    'Apply knowledge on the required types of company’s instruments which requires self-assessed stamp duties.',
+    'Foster an organisation culture of compliance relating to self-assessment stamp duties'
+  ],
+
+  trainingApproach: `
+    <p>Where appropriate, IRBM Stamp Duty training learning activities will include the following:</p>
+    <ul>
+      <li>Interactive Lectures & Videos</li>
+      <li>Pre and Post Test (Online)</li>
+      <li>Facilitated Group Discussions & Quiz</li>
+      <li>Practical exercises on calculation of stamp Duties</li>
+      <li>Workshops and Group Activities.</li>
+    </ul>
+    <p><strong>Pre-requisite:</strong> Participants are allowed to bring their laptops and devices for navigation of STAMPs system</p>
+  `,
+
+  whoShouldAttend: `
+    Chief Executive Officers / Managing Directors / General Managers / Directors / Chief Operating Officers / Chief Financial Officers / Tax Directors / Accountants / Finance / Administrative Managers/ Accounts Managers & Executives and staff with delegated responsibilities to ensure proper stamping is made on company’s instruments.
+  `,
+
+  content: [
+    '<strong>Module 1 : The Essentials of Malaysian Stamp Duty STSDS</strong>',
+    '• What you must know before applying self-assessment effective from 1 June 2025.',
+    '• Key principles, definition, chargeability, and scope including instruments.',
+    '• Fixed vs Ad Valorem: Not Just Numbers',
+    '• Decode the distinction for duty calculation via First Schedule Act 1949',
+    '• Budget 2026 Updates on Stamp Duty – Extension of stamp duty reliefs and exemptions',
+
+    '<strong>Module 2 : Amendments to Act, Audit Framework and Stamp duty exemption</strong>',
+    '• Amendments of Stamps Duty Act 1949',
+    '• Overview of Stamp Duty Audit framework for auditee companies.',
+    '• Stamp Duty General and Specific Exemptions, like Restructuring, Amalgamation of Companies and examples of scenarios',
+    '• Little-known reliefs that save thousands – Exemptions, remissions available and special cases',
+    '• Example of relief provisions on Stamp Duties',
+    '• Recent Stamp Duty Exemption Order updates and how to qualify',
+    '• Share Transaction Duty: When Is It Reduced?',
+    '• Practical exercise: How to verify calculation of stamp duty using online websites STAMP duty calculator for newbies',
+
+    '<strong>Module 3 : Determining whether such instruments are subject to stamp duty</strong>',
+    '• FAQs on employment contracts instruments signed on before 1 January 2025, period of 1 Jan 2025 to 31 December 2025 on whether stamp duties are applicable',
+    '• IRBM STAMPs online system – how to register for individuals, companies, agents and add users for company ID.',
+    '• Exemptions and remissions available and Special Cases',
+    '• Example of relief provisions on Stamp Duties',
+    '• When Things Go Wrong – The Real Cost of Non-Compliance',
+    '• Fines, penalties & late stamping charges effective from 1 Jan 2025.',
+    '• Common causes of audit exposure.',
+    '• Exchange transactions and valuation traps in property transfer valuation using private valuer versus government valuation portal (JPPH)',
+
+    '<strong>Module 4 : Navigating STAMPS system</strong>',
+    '• The do’s and don’ts',
+    '• User registration, selection of correct instruments',
+    '• How do stamping in STAMPS system',
+    '• Method of payments available – FPX and Virtual Account',
+
+    '<strong>Module 5 : Duty Calculation & Submission Mechanism</strong>',
+    '• Stamp duty calculation on instruments – Ad valorem duty and fixed duty application on instruments like',
+    '• Tenancy agreements for office, accommodation, leasing agreements, security documents like loan agreements, mortgages, sales and purchase agreements on immovable and movable assets, statutory declaration, partnership agreement, employment contracts, employment bonds, confirmation of employment and service level agreements',
+    '• Documents upload in SDSAS online system',
+    '• Types of documents subject to stamp duties',
+
+    '<strong>Module 6 : Preparing for The Big Shift in Stamp Duty Self-Assessment System</strong>',
+    '• Compliance checklist by departments for all documents for Phase 1: January 2026',
+    '• Instrument tracker for Stamp duty audit'
+  ],
+
+  brochure: 'https://otc.com.my/wp-content/uploads/2026/07/Brochure-Navigating-IRBM-Stamp-Duty-Self-Assessment-System-Oct-26-OTCSB.pdf'
+},
+
+    
+'public-incoterms': {
+  title: 'Understanding Delivery Rules Using Incoterms & Sales Of Goods Act',
+  catName: 'Sales & Marketing',
+  catClass: 'ai',
+    date: '14 & 15 Oct 2026 (Wed & Thu)',
+  time: '9:00 AM – 5:00 PM',
+  venue: 'Subang, Selangor / Remote Online Training',
+  duration: '2 Days',
+  hrd: 'HRD Corp Claimable',
+
+  description: `
+    <p><a href="https://otc.com.my/customize-program-hrdcorp/" target="_blank"><strong>Understanding Delivery Rules using Incoterms & Sales of Goods Act and Customs & Shipping Documentation</strong></a></p>
+
+    <p>In order to handle proper sales and purchase contract, we must understand the rule and law of delivery.</p>
+
+    <p>By attending this Understanding Delivery Rules program, you will able to choose the right Incoterms for international and domestic delivery and also be aware of the law that oversees the domestic sales and delivery condition.</p>
+  `,
+
+  objectives: [
+    '- Understand the purpose of Incoterms in trade',
+    '- Acquired the understanding of the rules of Incoterms',
+    '- Understand the benefit and risk associated with the Incoterms learned',
+    '- Develop ability to choose the proper Incoterms for delivery',
+    '- Understand the risk mitigation process in selling or buying',
+    '- Understand basic Letter of Credit and Documentary Collection payment method',
+    '- Understand the risk and benefit of Letter of Credit and Documentary collection',
+    '- Understand Customs Rule for import, export and transshipment'
+  ],
+
+  modeOfLearning: `
+    <p>Mode of learning is through presentation by the trainer with notes to be provided before the training proper. Brainstorming session and a short case study will be introduced and 20 questions test to be answered after the Understanding Delivery Rules training and submitted during training.</p>
+  `,
+
+  whoShouldAttend: `
+    Key participants which are encourage to attend this Understanding Delivery Rules program will be those involved in procurement or purchasing, logistics, shipping, sales, warehousing and finance.
+  `,
+
+  content: [
+    '<strong>Module 1 : Incoterms Basic Principles and Cargo Insurance (2 hour)</strong>',
+    '• Evolution of Incoterms',
+    '• Cargo title – rights of seller and buyers',
+    '• Principle and Purpose of Incoterms',
+    '• Benefit of Incoterms',
+    '• Incoterms for multi modal transport',
+    '• Incoterms for Sea and waterway',
+    '• Buyer and Seller Responsibilities',
+    '• Costs to consider when choosing Incoterms',
+    '• Limitation of Incoterms',
+    '• Packaging rule',
+    '• Cargo Insurance',
+
+    '<strong>Module 2 : Understanding EXW, FCA, FOB and FAS Incoterms (2 hours)</strong>',
+    '• Benefit and Risk with these Incoterms',
+    '• Rule of EXW',
+    '• Rule of FCA',
+    '• Rule of FOB',
+    '• Rule of FAS',
+    '• Key differences of the Incoterms',
+    '• Case study',
+
+    '<strong>Module 3 : Understanding CIF, CFR, CIP and CPT (2 hours)</strong>',
+    '• Benefit and Risk with these Incoterms',
+    '• Rule of CIF and CFR',
+    '• Rule of CIP and CPT',
+    '• Key differences of the Incoterms',
+    '• Case study',
+
+    '<strong>Module 4 : Understanding DAP, DPU and DDP (2 hours)</strong>',
+    '• Benefit and Risk with these Incoterms',
+    '• Rule of DAP',
+    '• Rule of new Incoterms DPU',
+    '• Rule of DDP',
+    '• Key differences of the Incoterms',
+    '• Case study',
+
+    '<strong>Module 5 : Sales of Goods Act for Malaysia and Sabah and Sarawak (2 hour)</strong>',
+    '• Key element of Sales of Good Act 1957',
+    '• Key element of Sales of Goods Act 1979 (Sabah and Sarawak)',
+    '• Key differences between SOGA 1957 versus SOGA 1979',
+    '• Difference between Incoterms versus SOGA',
+
+    '<strong>Module 6 : Understanding Shipping documentation (2 hours)</strong>',
+    '• Customs form used in Malaysia',
+    '• Customs law and rules on import, export and transshipment',
+    '• Bills of Lading',
+    '• Free Trade Agreement',
+    '• Certificate of Origin',
+    '• <a href="https://www.linkedin.com/company/74758977/admin/dashboard/" target="_blank">Quiz</a>'
+  ],
+
+  brochure: 'https://otc.com.my/wp-content/uploads/2026/08/Brochure-Understanding-Delivery-Rules-and-Contract-using-Incoterms-and-Sales-Oct-26-OTCSB.pdf'
+},
+
+
+      
+'public-dpo': {
+  title: 'Data Protection Officer Certificate Programme',
+  catName: 'Hybrid Training',
+  catClass: 'it',
+      date: '15 & 16 Oct 2026 (Thu & Fri)',
+  time: '9:00 AM – 5:00 PM',
+  venue: 'Subang, Selangor / Remote Online Training',
+  duration: '2 Days',
+  hrd: 'HRD Corp Claimable',
+
+  description: `
+    <p><strong>Data Protection Officer Certificate Program :</strong> This comprehensive DPO Certification Course is designed to equip professionals with the knowledge and skills necessary to fulfill the role of a Data Protection Officer under key data protection regulations, namely the Personal Data Protection (Amendment) Act 2024, Personal Data Protection Standards 2015 and other international privacy frameworks. The course provides a practical and legal foundation in data protection, privacy governance, risk management, and compliance.</p>
+  `,
+
+  objectives: [
+    'Understand core principles of data protection under Personal Data Protection (Amendment) Act 2024 and Personal Data Protection Standards 2015',
+    'Interpret and apply compliance requirements in real-world scenarios',
+    'Manage data protection impact assessments (DPIAs) and data subject rights',
+    'Monitor internal data processing activities and ensure lawful handling',
+    'Serve as the contact point for supervisory authorities and data subjects',
+    'Build and maintain a robust data protection compliance framework',
+    'Spot red flags in the Personal Data Protection framework'
+  ],
+
+  whoShouldAttend: [
+    'Appointed or aspiring Data Protection Officers (DPOs)',
+    'Compliance officers, legal professionals, IT/security managers',
+    'Data privacy consultants or auditors',
+    'HR, marketing, or operations professionals handling personal data'
+  ],
+
+  courseMethodology: [
+    'Virtual Online Training Session via Zoom',
+    'Highly Interactive Session, with a bilateral approach to the subject participants to share incidences at respective work locations,',
+    'Case Studies, ,',
+    'Mind Mapping and Recap Sessions,'
+  ],
+
+  content: [
+    '<strong>The Underlying reason for the enactment of Personal Data Protection Act 2010</strong>',
+    'Increasing number of the following cases- Identity Theft, Data Loss, Unauthorized dissemination of data, Fraudulent Activities',
+    '<strong>Overview of Personal Data Protection Act 2010</strong>',
+    'Regulates processing of personal data',
+    'Only commercial transactions',
+    'Not data processed outside Malaysia',
+    '7 Principles',
+    'Criminal',
+    'No civil remedies',
+
+    '<strong>Other supporting Regulations under PDPA 2010</strong>',
+    'Personal Data Protection Standards 2015',
+    'Personal Data Protection (Ammendment) Act 2024',
+    'Change of definition from Data User to Data Controller',
+    'Cross Border Transaction – Removal of whitelisted countries to introduction of minimum standards of countries who qualify to cross border transactions.',
+    'Increase of penalties for PDP principles breach to RM 1 Million',
+    'Introduction of biometrics data as sensitive personal data',
+    'Introduction of Data portability and the Data Subject’s rights',
+    'Introduction to mandatory personal data breach notification.',
+    'Imposition of obligations on Data Processor directly to comply with Security Principle',
+    'Introduction of the mandatory appointment of a Data Protection Officer (DPO)',
+    'The above proposed amendments will also be discussed in terms of compliance and to be read together with current related legal requirements, including the Evidence Act 1950',
+
+    '<strong>Data Subject, Data Controller & Data Processor (New definition under the amendment 2024)</strong>',
+    'Definition',
+    'Categories',
+
+    '<strong>Personal data</strong>',
+    'What is Personal Data and its express and implied definition',
+    'Forms of Personal Data: As long as it identifies a data subject',
+    'Email – Whether it can be classified as personal data depends on the circumstances of the case.',
+    'IP address – Whether it can be classified as personal data depends on the manner in which it is disclosed.',
+    'Employer and Employee relationship. Data collated as pre-employment checks; Data volunteered just prior to employment; Data obtained during the course of employment.',
+
+    '<strong>Commercial Transaction</strong>',
+    'Any transaction of a commercial nature, whether contractual or not.',
+    'What are the areas of commercial activity that falls under the purview of Commercial > Transaction.',
+    'Contracts (Data Processor Agreements)',
+    'Transfer of personal data overseas',
+
+    '<strong>Sensitive personal data</strong>',
+    'Definition and categories',
+    'Circumstances and conditions under which it can be processed or disseminated within the ambits of Personal Data Protection (Amendment) Act 2024',
+
+    '<strong>Processing – What constitutes Processing</strong>',
+    'Collecting',
+    'Recording',
+    'Holding',
+    'Storing',
+    'Organizing',
+    'Publishing on the Internet',
+    'Making available',
+
+    '<strong>Principles of Data Protection</strong>',
+    'For data to be processed lawfully in Malaysia, a data user shall comply with the following principles, namely',
+    'General Principle',
+    'Consent Management (Express / Implied Consent)',
+    'Notice and Choice Principle',
+    'Disclosure Principle',
+    'Security Principle',
+    'Retention Principle',
+    'Data Integrity Principle',
+    'Access Principle',
+    'A detailed explanation coupled with examples and case studies of each principle will be shared with participants. The exception to the General Principle will also be discussed. These principles will be read together with the Personal Data Protection Standards 2015.',
+
+    '<strong>Data Breach Management</strong>',
+    'Types of Data Breaches',
+    'Breach Notification Requirements',
+    'Internal Breach Response Procedures',
+    'Communicating with Affected Parties and The Personal Data Protection Commissioner',
+
+    '<strong>Rights of data subject</strong>',
+    'Right to access personal data',
+    'Right to correct personal data',
+    'Right to withdrawn consent',
+    'Right to prevent processing likely to cause damage or distress',
+    'Right to prevent processing for purpose of direct marketing',
+
+    '<strong>Transfer of Data Overseas</strong>',
+    'Who can authorise transfer',
+    'Circumstances under which Data User can effect transfer within the ambits of Personal Data Protection (Amendment) Act 2024',
+
+    '<strong>What Constitutes an Offence under the Personal Data Protection (Amendment) Act 2024</strong>',
+    'Summary of Offences',
+
+    '<strong>Appointment of a Data Protection Officer</strong>',
+    'Competency (Qualifications, experience, skill sets)',
+    'Skill sets',
+    'Scope of Work',
+    'Job Description',
+    'The job tasks of a Data Protection Officer',
+
+    '<strong>Ensuring PDPA Compliance:</strong>',
+    'To ensure the organization’s data processing activities align with the law’s requirements.',
+
+    '<strong>Advising on Data Protection Matters:</strong>',
+    'Provision of expert advice to the organization on all aspects of personal data protection, including data protection impact assessments (DPIAs) and the development of data protection policies.',
+
+    '<strong>Fostering a Data Protection Culture:</strong>',
+    'Playing a crucial role in promoting a culture of data protection within the organization. This involves educating employees about their responsibilities and ensuring data protection is integrated into the organization’s operations.',
+
+    '<strong>Managing Data Breaches:</strong>',
+    'Responsible for managing the incident, including reporting to the Commissioner and affected data subjects, and implementing measures to prevent future breaches.',
+
+    '<strong>Acting as a Liaison:</strong>',
+    'Is a point of contact between the organization and the Commissioner, as well as between the organization and data subjects. This includes handling inquiries, requests, and complaints related to personal data.',
+
+    '<strong>Monitoring Compliance:</strong>',
+    'Monitors the organization’s compliance with the PDP(A) A, including conducting regular audits and reviews of data processing activities.',
+
+    '<strong>Managing Data Subject Requests:</strong>',
+    'Facilitates the exercise of data subject rights, such as the right to access, correct, or withdraw consent for the processing of their personal data.',
+
+    '<strong>Updating Policies and Procedures:</strong>',
+    'Responsible for reviewing and updating the organization’s data protection policies, practices, and procedures to ensure they remain aligned with the PDPA and best practices.',
+
+    '<strong>Conducting Gap Analysis:</strong>',
+    'Conducts gap analysis to identify areas where the organization’s data protection practices fall short of compliance requirements and provides recommendations for improvement..',
+
+    '<strong>Developing Data Breach Response Plans:</strong>',
+    'Responsible for developing and maintaining a comprehensive data breach response plan, outlining the steps to be taken in the event of a data breach',
+
+    '<strong>Data Protection Impact Assessment (DPIA)</strong>',
+    'Critical process(s) that poses a major data protection risk(s)',
+    'Identifying Gaps (Vulnerabilities) in the critical process(s)',
+    'Risk Description based on the vulnerabilities',
+    'Severity Rating',
+    'Impact Analysis and rating',
+    'Likelihood Analysis and rating',
+    'Corrective Action / Data Protection Risk Mitigation Plan',
+    'Data Protection Risk Maturity Tracker.',
+
+    '<strong>Final Assessment & Certification</strong>',
+    'Multiple-choice test or project',
+    'Certification of completion (if accredited course)',
+    'Feedback and next steps for professional development',
+    'End of Session – Q & A'
+  ],
+
+  brochure: 'https://otc.com.my/wp-content/uploads/2026/08/Brcohure-DATA-PROTECTION-OFFICER-CERTIFICATE-PROGRAMME-Oct-26-OTCSB.pdf'
+},
+
+
+
+      'public-manufacturing': {
+
+        title: 'Manufacturing Efficiency Improvement Program',
+
+        catName: 'Manufacturing',
+
+        catClass: 'eng',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT MANUFACTURING COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'public-labour': {
+
+        title: 'Understanding Labour Laws – The Employment Act 1955',
+
+        catName: 'HR & Management',
+
+        catClass: 'hr',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT LABOUR LAW COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      /* ========================================================
+         IN-HOUSE PROGRAMS
+      ======================================================== */
+
+
+      'inhouse-accounting-1': {
+
+        title: 'Practical Taxation and SST',
+
+        catName: 'Accounting and Finance',
+
+        catClass: 'hr',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT PRACTICAL TAXATION AND SST COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'inhouse-accounting-2': {
+
+        title: 'Finance for Non-Finance Managers',
+
+        catName: 'Accounting and Finance',
+
+        catClass: 'hr',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT FINANCE FOR NON-FINANCE MANAGERS DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'inhouse-ai-1': {
+
+        title: 'AI Applications in Corporate Sector',
+
+        catName: 'Artificial Intelligence (AI)',
+
+        catClass: 'ai',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT AI APPLICATIONS IN CORPORATE SECTOR DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'inhouse-digital-1': {
+
+        title: 'Effective Digital Marketing Strategy',
+
+        catName: 'Digital Marketing',
+
+        catClass: 'ai',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT DIGITAL MARKETING COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'inhouse-engineering-1': {
+
+        title: 'Advanced Geometric Dimensioning & Tolerancing (GD&T)',
+
+        catName: 'Engineering',
+
+        catClass: 'eng',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT GD&T COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'inhouse-hr-1': {
+
+        title: 'HR Analytics and Workforce Planning',
+
+        catName: 'Human Resources (HR)',
+
+        catClass: 'hr',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT HR ANALYTICS COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE',
+
+          'Module 3: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      },
+
+
+      'inhouse-default': {
+
+        title: 'Selected Category Training Program',
+
+        catName: 'In-House Training',
+
+        catClass: 'ai',
+
+        duration: '2 Days',
+
+        hrd: 'HRD Corp Claimable',
+
+        description:
+          'PUT DEFAULT COURSE DESCRIPTION HERE.',
+
+        objectives: [
+
+          'PUT OBJECTIVE 1 HERE.',
+
+          'PUT OBJECTIVE 2 HERE.',
+
+          'PUT OBJECTIVE 3 HERE.',
+
+          'PUT OBJECTIVE 4 HERE.'
+
+        ],
+
+        content: [
+
+          'Module 1: PUT MODULE NAME HERE',
+
+          'Module 2: PUT MODULE NAME HERE'
+
+        ],
+
+        brochure: '#'
+
+      }
+
+    };
+
+
+    /*
+    ============================================================
+    DISPLAY COURSE
+    ============================================================
+    */
+
+   if (courseId && courseData[courseId]) {
+
+  const data = courseData[courseId];
+
+
+  // Course title
+  document.getElementById('course-title').textContent =
+    data.title;
+
+
+  // Category
+  const tag = document.getElementById('course-cat-tag');
+
+  tag.textContent = data.catName;
+
+  tag.className = `cc-tag ${data.catClass}`;
+
+
+  // Date
+// Date
+document.getElementById('course-date').textContent =
+  data.date || 'Date to be announced';
+
+// Time
+document.getElementById('course-time').textContent =
+  data.time || 'Time to be announced';
+
+// Venue
+document.getElementById('course-venue').textContent =
+  data.venue || 'Venue to be announced';
+
+
+// Duration
+document.getElementById('course-duration').textContent =
+  data.duration || 'Duration to be announced';
+
+
+  // HRD
+document.getElementById('course-hrd').textContent =
+  data.hrd || 'HRD Corp Claimable';
+
+
+  // Description
+document.getElementById('course-desc').innerHTML =
+  data.description;
+
+
+// Objectives
+document.getElementById('objectives-intro').textContent =
+  data.objectivesIntro || '';
+
+const objectivesList =
+  document.getElementById('course-objectives');
+
+objectivesList.innerHTML = '';
+
+data.objectives.forEach(function(objective) {
+
+  const li = document.createElement('li');
+
+  li.textContent = objective;
+
+  objectivesList.appendChild(li);
+
+});
+
+document.getElementById('software-note').textContent =
+  data.software || '';
+
+document.getElementById('training-intro').textContent =
+  data.trainingIntro || '';
+
+  const trainingApproachBlock =
+  document.getElementById('training-approach-block');
+
+const trainingApproach =
+  document.getElementById('training-approach');
+
+if (data.trainingApproach) {
+
+trainingApproach.innerHTML = data.trainingApproach;
+  trainingApproachBlock.style.display = 'block';
+
+} else {
+
+  trainingApproachBlock.style.display = 'none';
+
+}
+
+
+const whoShouldAttendBlock =
+  document.getElementById('who-should-attend-block');
+
+const whoShouldAttend =
+  document.getElementById('who-should-attend');
+
+if (data.whoShouldAttend) {
+
+  whoShouldAttend.textContent = data.whoShouldAttend;
+  whoShouldAttendBlock.style.display = 'block';
+
+} else {
+
+  whoShouldAttendBlock.style.display = 'none';
+
+}
+
+
+// Course Content
+const contentContainer =
+  document.getElementById('course-content');
+
+contentContainer.innerHTML = '';
+
+if (data.content && data.content.length > 0) {
+
+  data.content.forEach(function(module) {
+
+    const p = document.createElement('p');
+
+    p.innerHTML = module;
+
+    contentContainer.appendChild(p);
+
+  });
+
+} else {
+
+  contentContainer.innerHTML =
+    '<p>Course content will be updated soon.</p>';
+
+};
+
+  // Brochure
+  document.getElementById('brochure-link').href =
+    data.brochure;
+
+
+  // Change browser title
+  document.title =
+    data.title + ' | OTC Training Centre';
+
+}
+
+
+    /*
+    ============================================================
+    INVALID COURSE ID
+    ============================================================
+    */
+
+    else {
+
+      document.getElementById('course-title').textContent =
+        'Course Not Found';
+
+      document.getElementById('course-desc').textContent =
+        'Sorry, the selected training program could not be found.';
+
+      document.getElementById('course-objectives').innerHTML =
+        '<li>Please return to the programs page and select a valid course.</li>';
+
+      document.getElementById('course-content').innerHTML =
+        '';
+
+    }
+
+
+    /*
+    ============================================================
+    FORM SUBMISSION
+    ============================================================
+    */
+
+    function submitEnquiry(event) {
+
+      event.preventDefault();
+
+      alert(
+        'Enquiry submitted successfully! We will contact you soon.'
+      );
+
+    }
+
+  </script>
+
+</body>
+</html>

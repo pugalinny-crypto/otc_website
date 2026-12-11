@@ -1,0 +1,864 @@
+/* =================================================================
+   CONTACT.CSS — OTC Training Centre Contact Us Page
+   Style, Layout & Aesthetic aligned with OTC Corporate Theme
+   ================================================================= */
+
+/* Ensure Nav Links Never Overflow */
+.nav-wrap {
+  max-width: 1220px !important;
+  padding: 0 16px !important;
+  gap: 10px !important;
+}
+.nav-links {
+  gap: 2px !important;
+  flex: 1 !important;
+  justify-content: center !important;
+}
+.nl {
+  padding: 5px 8px !important;
+  font-size: 13px !important;
+  white-space: nowrap !important;
+}
+@media (max-width: 1050px) {
+  .nl {
+    padding: 4px 6px !important;
+    font-size: 12px !important;
+  }
+  .nav-wa {
+    padding: 5px 10px !important;
+    font-size: 11px !important;
+  }
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, #0099ff 0%, #60c5ff 60%, #ffd166 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+/* ---------- CSS CUSTOM PROPERTIES ---------- */
+:root {
+  --navy:       #000033;
+  --navy-mid:   #000055;
+  --navy-light: #00006e;
+  --blue:       #0099ff;
+  --blue-dark:  #0077cc;
+  --blue-pale:  #ebf6ff;
+  --gold:       #d4af37;
+  --emerald:    #10b981;
+  --emerald-bg: #ecfdf5;
+  --amber:      #f59e0b;
+  --amber-bg:   #fffbeb;
+  --white:      #ffffff;
+  --off-white:  #f8fbff;
+  --ink:        #0a0f1e;
+  --ink-2:      #2a3040;
+  --ink-3:      #8892a4;
+  --border:     #e2eaf4;
+  --border-light: rgba(0, 153, 255, 0.16);
+}
+
+/* ================================================================
+   DIRECT CHANNELS / WAYS TO REACH US SECTION
+   ================================================================ */
+.ct-channels-section {
+  padding: 64px 0 54px;
+  background: var(--white);
+  position: relative;
+}
+
+.ct-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 10px;
+}
+
+.ct-channel-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 26px 28px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 30, 80, 0.04);
+}
+
+.ct-channel-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--channel-accent, var(--blue));
+  opacity: 0.9;
+  transition: height 0.25s ease;
+}
+
+.ct-channel-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 153, 255, 0.4);
+  box-shadow: 0 18px 40px rgba(0, 30, 90, 0.09);
+}
+
+.ct-channel-card:hover::before {
+  height: 5px;
+}
+
+/* Channel Top Badge */
+.ct-channel-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.ct-channel-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  background: var(--channel-icon-bg, #e8f4ff);
+  color: var(--channel-icon-color, #0099ff);
+  transition: transform 0.3s ease;
+}
+
+.ct-channel-card:hover .ct-channel-icon {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.ct-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--channel-badge-bg, #e8f4ff);
+  color: var(--channel-badge-color, #0099ff);
+}
+
+.ct-beacon-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  position: relative;
+}
+
+.ct-beacon-dot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.4;
+  animation: pulse-beacon 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-beacon {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  50% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(0.9); opacity: 0; }
+}
+
+.ct-channel-title {
+  font-family: var(--f-head);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+
+.ct-channel-desc {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+  line-height: 1.6;
+  margin: 0 0 20px;
+  flex-grow: 1;
+}
+
+.ct-channel-info-box {
+  background: #f7faff;
+  border: 1px solid #e5edf7;
+  border-radius: 11px;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ct-info-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+.ct-info-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-top: 2px;
+}
+
+.ct-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-family: var(--f-head);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--btn-color, var(--blue));
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  text-decoration: none;
+}
+
+.ct-btn-primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.ct-email-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.ct-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f0f7ff;
+  border: 1px solid rgba(0, 153, 255, 0.25);
+  color: var(--blue);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ct-copy-btn:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+/* ================================================================
+   TWO-COLUMN MAIN ENQUIRY SECTION
+   ================================================================ */
+.ct-enquiry-section {
+  padding: 72px 0 80px;
+  background: linear-gradient(180deg, #f7faff 0%, #ffffff 100%);
+  position: relative;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.ct-enquiry-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+/* Left Column: Why Partner & Consultation Info */
+.ct-enquiry-left .tag {
+  margin-bottom: 12px;
+}
+
+.ct-enquiry-title {
+  font-family: var(--f-display);
+  font-size: clamp(2rem, 3.8vw, 2.9rem);
+  line-height: 1.1;
+  letter-spacing: 0.6px;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+
+.ct-enquiry-desc {
+  font-size: 0.94rem;
+  color: var(--ink-2);
+  line-height: 1.7;
+  margin-bottom: 26px;
+}
+
+.ct-benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.ct-benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 18px;
+  background: var(--white);
+  border: 1px solid #e3eef9;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 30, 80, 0.03);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.ct-benefit-item:hover {
+  transform: translateX(4px);
+  border-color: rgba(0, 153, 255, 0.4);
+}
+
+.ct-benefit-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(0, 153, 255, 0.12), rgba(0, 153, 255, 0.24));
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.ct-benefit-body strong {
+  display: block;
+  font-family: var(--f-head);
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 3px;
+}
+
+.ct-benefit-body p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+/* Consultation Guarantee Box */
+.ct-guarantee-card {
+  padding: 20px 22px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #000033 0%, #061e56 100%);
+  border: 1px solid rgba(0, 153, 255, 0.25);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 51, 0.14);
+}
+
+.ct-guarantee-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(0, 153, 255, 0.2);
+  border: 1px solid rgba(0, 153, 255, 0.4);
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.ct-guarantee-text strong {
+  display: block;
+  font-family: var(--f-head);
+  font-size: 0.98rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+  color: var(--white);
+}
+
+.ct-guarantee-text p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.5;
+}
+
+/* Right Column: Custom Stylings for Form Box on Contact Page */
+.ct-form-card {
+  background: #000033;
+  border: 1px solid rgba(0, 153, 255, 0.25);
+  border-radius: 22px;
+  padding: 34px 32px 30px;
+  box-shadow: 0 20px 50px rgba(0, 15, 60, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.ct-form-card::after {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 153, 255, 0.18), transparent 70%);
+  pointer-events: none;
+}
+
+.ct-form-head {
+  margin-bottom: 22px;
+}
+
+.ct-form-head h3 {
+  font-family: var(--f-head);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--white);
+  margin: 0 0 6px;
+}
+
+.ct-form-head p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+/* ================================================================
+   REGIONAL HUBS / OFFICE PRESENCE SECTION
+   ================================================================ */
+.ct-hubs-section {
+  padding: 68px 0 74px;
+  background: var(--white);
+  position: relative;
+}
+
+.ct-hubs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.ct-hub-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px 24px;
+  box-shadow: 0 4px 18px rgba(0, 30, 80, 0.04);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.ct-hub-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 153, 255, 0.4);
+  box-shadow: 0 14px 34px rgba(0, 30, 90, 0.08);
+}
+
+.ct-hub-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ct-hub-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #f0f7ff;
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.ct-hub-region {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--blue);
+}
+
+.ct-hub-name {
+  font-family: var(--f-head);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin: 2px 0 0;
+}
+
+.ct-hub-desc {
+  font-size: 0.85rem;
+  color: var(--ink-2);
+  line-height: 1.6;
+  margin: 0 0 18px;
+  flex-grow: 1;
+}
+
+.ct-hub-details {
+  border-top: 1px solid #edf3fa;
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+}
+
+.ct-hub-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ct-hub-detail-row i {
+  color: var(--blue);
+  width: 16px;
+  text-align: center;
+}
+
+/* ================================================================
+   FAQ SECTION — CREATIVE ACCORDION WITH FILTER TABS
+   ================================================================ */
+.ct-faq-section {
+  padding: 80px 0 88px;
+  background: linear-gradient(180deg, #f7faff 0%, #edf4fc 100%);
+  position: relative;
+  border-top: 1px solid var(--border);
+}
+
+.ct-faq-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 36px;
+}
+
+.ct-faq-header .ab-section-sub {
+  margin: 8px auto 0;
+  text-align: center;
+}
+
+/* FAQ Category Filter Tabs */
+.ct-faq-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 34px;
+}
+
+.ct-faq-tab {
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-family: var(--f-head);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  background: var(--white);
+  border: 1px solid #dbe6f5;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ct-faq-tab:hover {
+  background: #f0f7ff;
+  border-color: rgba(0, 153, 255, 0.4);
+  color: var(--blue);
+}
+
+.ct-faq-tab.active {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+  box-shadow: 0 6px 18px rgba(0, 0, 51, 0.15);
+}
+
+.ct-faq-tab.active i {
+  color: #38bdf8;
+}
+
+/* FAQ Search Box */
+.ct-faq-search-wrap {
+  max-width: 480px;
+  margin: 0 auto 32px;
+  position: relative;
+}
+
+.ct-faq-search-wrap i {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-3);
+  font-size: 0.95rem;
+}
+
+.ct-faq-search-input {
+  width: 100%;
+  padding: 12px 16px 12px 44px;
+  border-radius: 12px;
+  border: 1px solid #d4e2f2;
+  background: var(--white);
+  font-size: 0.88rem;
+  color: var(--ink);
+  box-shadow: 0 4px 14px rgba(0, 30, 80, 0.04);
+  transition: all 0.2s ease;
+}
+
+.ct-faq-search-input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(0, 153, 255, 0.15);
+}
+
+/* Accordion Container */
+.ct-faq-accordion {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ct-faq-item {
+  background: var(--white);
+  border: 1px solid #e1ecf8;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 3px 12px rgba(0, 30, 80, 0.03);
+}
+
+.ct-faq-item:hover {
+  border-color: #aed6fc;
+}
+
+.ct-faq-item.open {
+  border-color: rgba(0, 153, 255, 0.4);
+  box-shadow: 0 8px 24px rgba(0, 30, 80, 0.08);
+}
+
+.ct-faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+}
+
+.ct-faq-q-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-grow: 1;
+}
+
+.ct-faq-cat-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #f0f7ff;
+  color: var(--blue);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.ct-faq-q-text {
+  font-family: var(--f-head);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.4;
+}
+
+.ct-faq-toggle-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f2f7fc;
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, color 0.2s ease;
+}
+
+.ct-faq-item.open .ct-faq-toggle-icon {
+  transform: rotate(180deg);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.ct-faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  opacity: 0;
+}
+
+.ct-faq-item.open .ct-faq-answer {
+  max-height: 1400px;
+  opacity: 1;
+}
+
+.ct-faq-answer-inner {
+  padding: 0 24px 22px 24px;
+  font-size: 0.91rem;
+  color: var(--ink-2);
+  line-height: 1.75;
+  border-top: 1px solid #f1f6fc;
+  padding-top: 16px;
+}
+
+.ct-faq-answer-inner p {
+  margin: 0 0 10px;
+}
+
+.ct-faq-answer-inner p:last-child {
+  margin-bottom: 0;
+}
+
+
+.ct-faq-answer-inner a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+.ct-faq-answer-inner a:hover {
+  color: var(--navy);
+}
+
+.ct-faq-answer-inner ul,
+.ct-faq-answer-inner ol {
+  margin: 8px 0 12px 20px;
+  padding: 0;
+}
+
+.ct-faq-answer-inner li {
+  margin-bottom: 6px;
+}
+
+.ct-faq-answer-inner li:last-child {
+  margin-bottom: 0;
+}
+
+.ct-faq-answer-inner strong {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.ct-faq-no-results {
+  display: none;
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--ink-3);
+  font-size: 0.95rem;
+}
+
+
+/* ================================================================
+   RESPONSIVE MEDIA QUERIES
+   ================================================================ */
+@media (max-width: 992px) {
+  .ct-channels-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ct-enquiry-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ct-hubs-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ct-cta-wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .ct-channels-section {
+    padding: 48px 0 40px;
+  }
+
+  .ct-enquiry-section {
+    padding: 52px 0 60px;
+  }
+
+  .ct-form-card {
+    padding: 24px 20px;
+  }
+
+  .ct-faq-section {
+    padding: 56px 0 64px;
+  }
+
+  .ct-faq-question {
+    padding: 16px 18px;
+  }
+
+  .ct-faq-q-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .ct-faq-answer-inner {
+    padding: 0 18px 18px;
+  }
+
+  .ct-cta-btns {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .ct-cta-btns a {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
